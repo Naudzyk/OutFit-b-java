@@ -1,0 +1,20 @@
+
+syntax = "proto3";
+
+package fashionai;
+
+option java_package = "com.example.OutfitLens";
+option java_outer_classname = "FashionAiProto";
+
+service VisualSearchService {
+  rpc FindSimilar(FindSimilarRequest) returns (FindSimilarResponse);
+}
+
+message FindSimilarRequest {
+  bytes image = 1;
+}
+
+message FindSimilarResponse {
+  repeated int64 product_ids = 1;
+  int64 processing_time_ms = 2;
+}

@@ -95,9 +95,6 @@ public class Product {
     // Партнёрская ссылка (если используется)
     private String affiliateLink;
 
-    // Флаг: является ли товар "в тренде"
-    private boolean isTrending = false;
-
     // Цена для сравнения (чтобы показывать "было/стало")
     private BigDecimal originalPrice;
 
