@@ -54,7 +54,7 @@ public class VisualSearchServiceImpl implements VisualSearchService {
             response = aiGrpcClient.findSimilarProducts(image);
         } catch (Exception e) {
             log.error("Ошибка при вызове AI-сервиса", e);
-            throw new AiServiceException("Сервис временно недоступен", e);
+            throw new AiServiceException("Сервис временно недоступен");
         }
 
         if (response.productIds() != null && !response.productIds().isEmpty()) {

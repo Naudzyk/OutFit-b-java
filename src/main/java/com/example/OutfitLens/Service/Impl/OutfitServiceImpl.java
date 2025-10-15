@@ -59,6 +59,7 @@ public class OutfitServiceImpl implements OutfitService {
     }
 
     @Transactional(readOnly = true)
+    @Override
     public List<ProductDto> getRecommendationsForOutfit(Outfit outfit) {
         Set<String> categoriesInOutfit = outfit.getItems().stream()
                 .map(item -> item.getProduct() != null ? item.getProduct().getCategory() : item.getCategory())
